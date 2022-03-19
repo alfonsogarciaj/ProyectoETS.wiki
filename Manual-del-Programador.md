@@ -1,3 +1,5 @@
+ <img src="https://user-images.githubusercontent.com/91060831/158379573-7c7fe284-87a3-40a3-b8eb-30874de5c57e.png" width="150"/>
+
 El manual del programador, también conocido como Manual Técnico o del analista, juega un papel importante dentro del sistema debido a que luego de instalar el sistema y ponerlo en producción, se tiene la ardua tarea de darle mantenimiento para que el sistema continúe siendo operacional.
 
 Tomando en cuenta que las personas que dan mantenimiento al sistema no necesariamente son las mismas personas que lo desarrollaron, es necesario contar con una herramienta o el manual técnico que me permita aprender fácilmente como está integrado el sistema desde el punto de vista técnico, presentando claramente cada uno de los procesos del sistemas y su interrelación para formar el sistema completo. Además de indicar cada uno de los datos o información que se almacena en la base de datos del sistema, sus relaciones y las transformaciones que sufren los datos para convertirse en información.
@@ -8,17 +10,17 @@ Elementos que debe incluir el Manual del Programador.
 
 Al igual que el manual de usuario, el manual del Programador debe contener los elementos que sean los más importantes para la empresa. A continuación se proponen unas partes fundamentales para un manual del programador:
 
-Portada
-Índice
-Introducción
-Objetivos
-Requerimientos técnicos del sistema
-Diagrama DFD
-Diagrama Entidad Relación y normalización de la base de datos
-Descripción de las tablas de la base de datos
-Definición y descripción de variables usadas en el sistema.
-Diccionario de datos
-La descripción de módulos o procesos detallando Entrada-Proceso-Salida.
+- Portada
+- Índice
+- Introducción
+- Objetivos
+- Requerimientos técnicos del sistema
+- Diagrama DFD
+- Diagrama Entidad Relación y normalización de la base de datos
+- Descripción de las tablas de la base de datos
+- Definición y descripción de variables usadas en el sistema.
+- Diccionario de datos
+- La descripción de módulos o procesos detallando Entrada-Proceso-Salida.
 
 Elementos que debe incluir el manual del programador:
 
