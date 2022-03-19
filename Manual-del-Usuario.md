@@ -1,0 +1,1 @@
+Manual donde el usuario podrá conocer lo suficiente para usar nuestro software
