@@ -15,12 +15,19 @@ Al igual que el manual de usuario, el manual del Programador debe contener los e
 - Introducción
 - Objetivos
 - Requerimientos técnicos del sistema
-- Diagrama DFD
+- Diagrama Casos de Uso
+- Diagrama de Clases
 - Diagrama Entidad Relación y normalización de la base de datos
 - Descripción de las tablas de la base de datos
 - Definición y descripción de variables usadas en el sistema.
 - Diccionario de datos
 - La descripción de módulos o procesos detallando Entrada-Proceso-Salida.
+
+### Introducción
+
+### Diagrama de Clases
+
+<img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/main/img/DiagramaClasesPharmaGuardia.drawio.png"/>
 
 Elementos que debe incluir el manual del programador:
 
