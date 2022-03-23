@@ -131,7 +131,9 @@ __Especificación Casos de USO__
 
 <img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/main/img/DiagramaClasesPharmaGuardia.drawio.png"/>
 
-Elementos que debe incluir el manual del programador:
+
+
+### Elementos que debe incluir el manual del programador:
 
 Estructura de datos y características físicas y lógicas de los archivos usados.
 Detalle de las condiciones especiales de ejecución tales como banderas, palabras claves, prerrequisitos, usos específicos de recursos.
