@@ -23,9 +23,111 @@ Al igual que el manual de usuario, el manual del Programador debe contener los e
 - Diccionario de datos
 - La descripción de módulos o procesos detallando Entrada-Proceso-Salida.
 
-### Introducción
+## Diagrama de Casos de USO
 
-### Diagrama de Clases
+__Especificación Casos de USO__
+
+##### Autor: Farmacia
+
+ |  Caso de Uso	CU | Registrarse  |
+  |---|---|
+  | Actor  |  Farmacia |
+  | Descripción | La farmacia debe registrar su establecimiento con su horario |
+  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
+  | Pre-condiciones | Debe solicitar Registrarse y a la comprobación del administrador  |  
+  | Post-condiciones  | Podrá establecer un horario y contartar con los clientes a traves de la aplicación  |  
+  |  Requerimientos | Farmacia Real  |
+  |  Notas |  _Notas adicionales_ |
+  | Autor  | Jefe de la Farmacia |
+  |Fecha | Cuando se desee |
+
+ |  Caso de Uso	CU | Identificarse  |
+  |---|---|
+  | Actor  |  Farmacia |
+  | Descripción | La Farmacia debe identificarse para poder modificar o editar o contactar con los clientes |
+  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
+  | Pre-condiciones | Debe estar registrado  |  
+  | Post-condiciones  | Podrá editar su perfil  |  
+  |  Requerimientos | Registrada  |
+  |  Notas |  _Notas adicionales_ |
+  | Autor  | Jefe de la Farmacia o cualquier empleado que se le permita|
+  |Fecha | Cuando se desee |
+
+##### Autor: Usuario/Cliente
+
+ |  Caso de Uso	CU | Registrarse  |
+  |---|---|
+  | Actor  |  Usuario/cliente |
+  | Descripción | El cliente debe facilitar sus datos personales para su correcta creacion de perfil |
+  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
+  | Pre-condiciones | Debe solicitar Registrarse  |  
+  | Post-condiciones  | Podrá editar su perfil como también podrá establecer Farmacia de confianza para que el manejo de la aplicación sea mas comoda |  
+  |  Requerimientos | Persona Física  |
+  |  Notas |  _Notas adicionales_ |
+  | Autor  | Cualquier Usuario |
+  |Fecha | Cuando se desee |
+
+ |  Caso de Uso	CU | Identificarse  |
+  |---|---|
+  | Actor  |  Usuario/cliente |
+  | Descripción | El cliente debe facilitar sus datos personales |
+  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
+  | Pre-condiciones | Debe estar Registrado  |  
+  | Post-condiciones  | Podrá editar y contactar directamente con cualquier Farmacia |  
+  |  Requerimientos | Persona Física  |
+  |  Notas |  _Notas adicionales_ |
+  | Autor  | Cualquier Usuario |
+  |Fecha | Cuando se desee |
+
+ |  Caso de Uso	CU | Añadir Farmacia  |
+  |---|---|
+  | Actor  |  Usuario/cliente |
+  | Descripción | El cliente añadirá una farmacia de confianza que sera la que el suela ir |
+  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
+  | Pre-condiciones | Debe estar identificado  |  
+  | Post-condiciones  | Podrá contactar directamente con cualquier Farmacia |  
+  |  Requerimientos | Persona Física  |
+  |  Notas |  _Notas adicionales_ |
+  | Autor  | Cualquier Usuario |
+  |Fecha | Cuando se desee |
+
+ |  Caso de Uso	CU | Eliminar Farmacia  |
+  |---|---|
+  | Actor  |  Usuario/cliente |
+  | Descripción | El cliente eliminará una farmacia de confianza |
+  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
+  | Pre-condiciones | Debe estar identificado  |  
+  | Post-condiciones  | No le aparecerá mas como farmacia de confianza |  
+  |  Requerimientos | Persona Física  |
+  |  Notas |  _Notas adicionales_ |
+  | Autor  | Cualquier Usuario |
+  |Fecha | Cuando se desee |
+
+ |  Caso de Uso	CU | Modificar Farmacia  |
+  |---|---|
+  | Actor  |  Usuario/cliente |
+  | Descripción | El cliente modificara una farmacia de confianza que sera la que el suela ir |
+  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
+  | Pre-condiciones | Debe estar identificado  |  
+  | Post-condiciones  | Podrá contactar directamente con cualquier Farmacia |  
+  |  Requerimientos | Persona Física  |
+  |  Notas |  _Notas adicionales_ |
+  | Autor  | Cualquier Usuario |
+  |Fecha | Cuando se desee |
+
+ |  Caso de Uso	CU | Buscar Farmacia  |
+  |---|---|
+  | Actor  |  Usuario/cliente |
+  | Descripción | El cliente podrá buscar la farmacia de guardia |
+  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
+  | Pre-condiciones | No es necesario estar Registrado ni Identificado, solo podrá ver que Farmacias estan de Guardia  |  
+  | Post-condiciones  | Podrá ver por diferentes formas cual es la Farmacia de guardia que mejor le venga |  
+  |  Requerimientos | Persona Física  |
+  |  Notas |  _Notas adicionales_ |
+  | Autor  | Cualquier Usuario |
+  |Fecha | Cuando se desee |
+
+## Diagrama de Clases
 
 <img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/main/img/DiagramaClasesPharmaGuardia.drawio.png"/>
 
