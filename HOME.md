@@ -7,5 +7,3 @@
 [Manual del Usuario](https://github.com/alfonsogj14/ProyectoETS/wiki/Manual-del-Usuario)
 
 [Manual del Programador](https://github.com/alfonsogj14/ProyectoETS/wiki/Manual-del-Usuario)
-
-[Diagrama de Clases](https://github.com/alfonsogj14/ProyectoETS/wiki/Manual-del-Programador#diagrama-de-clases)
