@@ -25,6 +25,8 @@ Al igual que el manual de usuario, el manual del Programador debe contener los e
 
 ## Diagrama de Casos de USO
 
+<img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/develop/img/DiagramaCasosDeUso.jpg"/>
+
 __Especificación Casos de USO__
 
 ##### Autor: Farmacia
