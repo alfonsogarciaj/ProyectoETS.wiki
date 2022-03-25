@@ -1,4 +1,6 @@
- <img src="https://user-images.githubusercontent.com/91060831/158379573-7c7fe284-87a3-40a3-b8eb-30874de5c57e.png" width="150"/>
+<div align="justify">
+ 
+<img src="https://user-images.githubusercontent.com/91060831/158379573-7c7fe284-87a3-40a3-b8eb-30874de5c57e.png" width="150"/>
 
 El manual de usuario es el documento técnico que explica el funcionamiento del software o sistema desarrollado como producto resultante del proyecto.
 
@@ -69,3 +71,5 @@ Muestra en forma condensada el flujo general de la información y de las activid
 - Es el documento definitivo de cara al usuario y debe ser completo, explicando paso a paso como acceder a cada opción del sistema y para qué sirve cada una de ellas. Describe con detalle las cualidades del sistema y su uso, los informes de error generados y las situaciones en que surgen esos errores. Los - sistemas de ayuda en línea evitan que el usuario pierda tiempo en consultas manuales.
 - También se pueden agregar los siguientes aspectos: Objetivos del sistema, convenciones utilizadas y consideraciones generales y el glosario de términos técnicos.
 - Es importante la captura de las pantallas para ilustrar los pasos.
+
+</div>
