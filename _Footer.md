@@ -1,1 +1,1 @@
-gjgjgjg
+Integrantes del proyecto: Álvaro Hernández Rocío      Alfonso García Jorge      Ricardo Adrian Medina Gómez   
