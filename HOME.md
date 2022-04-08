@@ -1,5 +1,6 @@
 # PharmaGuardia <img src="https://user-images.githubusercontent.com/91060831/158379573-7c7fe284-87a3-40a3-b8eb-30874de5c57e.png" width="150"/>
 
+<div align="justify">
 
 PharmaGuardia es un proyecto donde se facilita al usuario la busquedad de farmacias de guardia, según la zona que desee.
 Lo que buscamos es que el usuario de nuestra aplicación en cualquier caso o situación que se encuentre pueda encontrar de manera rápida y eficaz. Muchos seguramente después de estar en urgencias por la noche piensan “Que faena buscar una farmacia de guardia” pues con nuestra aplicación facilitamos esto, el usuario a través de la geolocalización, y otras formas, podrá encontrar la farmacia mas cercana y la ruta que debe utilizar.
@@ -22,5 +23,5 @@ What we are looking for is that the user of our application in any case or situa
 We would also like to add that the user can give "trust" to a pharmacy. This trusted pharmacy is the one that any user uses frequently and where they will have direct contact with it, to find out if, for example, their monthly medications already appear and they do not have to travel unnecessarily.
 It is a project focused on fully helping the user by facilitating any management they have between their Health Center and the Pharmacy.
 
-
+</div>
 
