@@ -8,3 +8,4 @@ PharmaGuardia es un proyecto donde se busca facilitar al usuario la busquedad de
 
 [Manual del Programador](https://github.com/alfonsogj14/ProyectoETS/wiki/Manual-del-Usuario)
 
+# PharmaGuardia EN
