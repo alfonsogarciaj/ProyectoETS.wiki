@@ -13,7 +13,7 @@ Es un proyecto enfocado ayudar plenamente al usuario facilitando cualquier gesti
 
 [Manual del Usuario](https://github.com/alfonsogj14/ProyectoETS/wiki/Manual-del-Usuario)
 
-[Manual del Programador](https://github.com/alfonsogj14/ProyectoETS/wiki/Manual-del-Usuario)
+[Manual del Programador](https://github.com/alfonsogj14/ProyectoETS/wiki/Manual-del-Programador)
 
 # PharmaGuardia EN <img src="https://user-images.githubusercontent.com/91060831/158379573-7c7fe284-87a3-40a3-b8eb-30874de5c57e.png" width="150"/>
 
