@@ -1,3 +1,7 @@
+<div align="justify">
+ 
+<img src="https://user-images.githubusercontent.com/91060831/158379573-7c7fe284-87a3-40a3-b8eb-30874de5c57e.png" width="150"/>
+
 The user's manual is the technical document that explains the operation of the software or system developed as a result of the project.
 It exposes the processes that the user can perform with the implemented system. To achieve this, it is necessary to detail each and every one of the characteristics of the programs and the way to access and enter information.
 It allows users to know the details of what activities they will have to develop to achieve the system's objectives. It gathers the information, standards and documentation necessary for the user to know and use the developed application adequately.
@@ -52,3 +56,5 @@ Reference Manual.
 This is the definitive document for the user and must be complete, explaining step by step how to access each option of the system and what each of them is for. It describes in detail the qualities of the system and its use, the error reports generated and the situations in which these errors arise. On-line help systems prevent the user from wasting time in manual queries.
 The following aspects can also be added: System objectives, conventions used and general considerations and the glossary of technical terms.
 It is important to capture screenshots to illustrate the steps.
+
+</div>
