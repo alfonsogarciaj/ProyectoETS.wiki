@@ -28,7 +28,7 @@ It is a project focused on fully helping the user by facilitating any management
 
 [User Manual](https://github.com/alfonsogj14/ProyectoETS/wiki/User-Manual)
 
-[Programmer's Manual](https://github.com/alfonsogj14/ETSProject/wiki/User-Manual)
+[Programmer's Manual](https://github.com/alfonsogj14/ProyectoETS/wiki/Programmer's-Manual)
 
 </div>
 
