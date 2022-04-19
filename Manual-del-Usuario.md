@@ -2,6 +2,7 @@
  
 <img src="https://user-images.githubusercontent.com/91060831/158379573-7c7fe284-87a3-40a3-b8eb-30874de5c57e.png" width="150"/>
 
+<h2></h2>
 El manual de usuario es el documento técnico que explica el funcionamiento del software o sistema desarrollado como producto resultante del proyecto.
 
 Expone los procesos que el usuario puede realizar con el sistema implantado. Para lograr esto, es necesario que se detallen todas y cada una de las características que tienen los programas y la forma de acceder e introducir información.
