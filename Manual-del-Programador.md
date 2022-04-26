@@ -29,9 +29,22 @@ Al igual que el manual de usuario, el manual del Programador debe contener los e
 
 <img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/develop/img/DiagramaCasosDeUso.jpg"/>
 
-__Especificación Casos de USO__
+### Especificación Casos de USO
 
 ##### Autor: Farmacia
+
+
+|  Actor | XXX (Nombre del Actor) |
+|---|---|
+| Descripción  | _Breve descripción del actor_  |
+| Características  | _Características que describen al actor_ |
+| Relaciones | _Relaciones que tiene con otros actores. Básicamente cuando realiza las mismas acciones que otro actor._  |
+| Referencias | _Que casos de uso realiza_ |   
+|  Notas |  _Notas adicionales_ |
+| Autor  | _Quien desarrolla la especificación del actor_ |
+|Fecha | _Fecha de la especificación_ |
+
+__Casos de Uso autor Farmacia__
 
  |  Caso de Uso	CU | Registrarse  |
   |---|---|
@@ -58,6 +71,20 @@ __Especificación Casos de USO__
   |Fecha | Cuando se desee |
 
 ##### Autor: Usuario/Cliente
+
+
+
+|  Actor | XXX (Nombre del Actor) |
+|---|---|
+| Descripción  | _Breve descripción del actor_  |
+| Características  | _Características que describen al actor_ |
+| Relaciones | _Relaciones que tiene con otros actores. Básicamente cuando realiza las mismas acciones que otro actor._  |
+| Referencias | _Que casos de uso realiza_ |   
+|  Notas |  _Notas adicionales_ |
+| Autor  | _Quien desarrolla la especificación del actor_ |
+|Fecha | _Fecha de la especificación_ |
+
+__Casos de Uso autor Usuario__
 
  |  Caso de Uso	CU | Registrarse  |
   |---|---|
