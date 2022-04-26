@@ -34,11 +34,11 @@ Characteristics | _Characteristics that describe the actor_ | _Relationships wit
 | Relationships | Relationships that the actor has with other actors. Basically when it performs the same actions as another actor.
 References _ _What use cases it performs_ | _Notes_ | _Additional notes_ | _Notes that describe the actor_ | _Note   
 | Notes | _Additional notes_ |
-| Author _ _Who developed the actor's specification_ | _Date_ _Date_ _Date of the actor's development_ | _Date of the actor's development
-|Date _ _Date of specification_ | _Date of the specification_ |
+| Author: Who developed the actor's specification_ | _Date_ _Date_ _Date of the actor's development_ | _Date of the actor's development
+|Date: Date of specification_ | _Date of the specification_ |
 
 
-Use Cases authored by Pharmacy
+__Use Cases authored by Pharmacy__
 
  | CU Use Case | Register |
   |---|---|
