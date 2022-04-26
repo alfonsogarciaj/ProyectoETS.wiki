@@ -53,136 +53,136 @@ __Use Cases authored by Pharmacy__
   Date | | When desired |
 
 
- |  Caso de Uso	CU | Identificarse  |
+ | CU Use Case | Identify |
   |---|---|
-  | Actor  |  Farmacia |
-  | Descripción | La Farmacia debe identificarse para poder modificar o editar o contactar con los clientes |
-  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
-  | Pre-condiciones | Debe estar registrado  |  
-  | Post-condiciones  | Podrá editar su perfil  |  
-  |  Requerimientos | Registrada  |
-  |  Notas |  _Notas adicionales_ |
-  | Autor  | Jefe de la Farmacia o cualquier empleado que se le permita|
-  |Fecha | Cuando se desee |
+  | Actor | Pharmacy |
+  | Description | The Pharmacy must identify itself in order to be able to modify or edit or contact customers.
+  | Basic flow | _Step by step description of the execution. (1->2->3.)_ |
+  | Pre-conditions | Must be registered | Post-conditions | Post-conditions | Post-conditions | Post-conditions | Post-conditions  
+  | | Post-conditions | You will be able to edit your profile |  
+  | | Requirements | Registered |
+  | _Additional Notes | _Additional Notes_ |
+  | Author | Head of Pharmacy or any employee who is allowed to do so| | Date | When you wish to edit your profile | | Date | When you wish to edit your profile | | Date |
+  | | Date | When desired |
 
-##### Autor: Usuario/Cliente
+##### Author: User/Customer
 
 
 
-|  Actor | XXX (Nombre del Actor) |
+| Actor | XXX (Actor's Name) |
 |---|---|
-| Descripción  | _Breve descripción del actor_  |
-| Características  | _Características que describen al actor_ |
-| Relaciones | _Relaciones que tiene con otros actores. Básicamente cuando realiza las mismas acciones que otro actor._  |
-| Referencias | _Que casos de uso realiza_ |   
-|  Notas |  _Notas adicionales_ |
-| Autor  | _Quien desarrolla la especificación del actor_ |
-|Fecha | _Fecha de la especificación_ |
+Description | _Brief description of the actor_ | _Characteristics describing the actor_ | _Features describing the actor
+Characteristics | _Characteristics that describe the actor_ | _Relationships with other actors_ | _Relationships that the actor has with other actors
+| Relationships | _Relationships that the actor has with other actors. Basically when it performs the same actions as another actor.
+References _ _What use cases it performs_ | _Notes_ | _Additional notes_ | _Notes that describe the actor_ | _Note   
+| Notes | _Additional notes_ |
+| Author _ _Who developed the actor's specification_ | _Date_ _Date_ _Date of the actor's development_ | _Date of the actor's development
+|Date _ _Date of specification_ | _Date of the specification_ |
 
-__Casos de Uso autor Usuario__
+__User Author Use Cases__
 
- |  Caso de Uso	CU | Registrarse  |
+ CU Use Case | | Register |
   |---|---|
-  | Actor  |  Usuario/cliente |
-  | Descripción | El cliente debe facilitar sus datos personales para su correcta creacion de perfil |
-  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
-  | Pre-condiciones | Debe solicitar Registrarse  |  
-  | Post-condiciones  | Podrá editar su perfil como también podrá establecer Farmacia de confianza para que el manejo de la aplicación sea mas comoda |  
-  |  Requerimientos | Persona Física  |
-  |  Notas |  _Notas adicionales_ |
-  | Autor  | Cualquier Usuario |
-  |Fecha | Cuando se desee |
+  | Actor | User/Customer |
+  | Description: The customer must provide his personal data for the correct creation of the profile.
+  | Basic flow | _Step by step description of the execution. (1->2->3.)_ |
+  Pre-conditions | You must apply for registration | Post-conditions | Post-conditions | Post-conditions | Post-conditions | Post-conditions  
+  | Post-conditions | You will be able to edit your profile as well as set up a trusted pharmacy to make the application more user friendly.  
+  | | Requirements | Physical Person |
+  | Notes | _Additional Notes |
+  | Author | Any User |
+  Date | | When desired |
 
- |  Caso de Uso	CU | Identificarse  |
+ | CU Use Case | Identify |
   |---|---|
-  | Actor  |  Usuario/cliente |
-  | Descripción | El cliente debe facilitar sus datos personales |
-  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
-  | Pre-condiciones | Debe estar Registrado  |  
-  | Post-condiciones  | Podrá editar y contactar directamente con cualquier Farmacia |  
-  |  Requerimientos | Persona Física  |
-  |  Notas |  _Notas adicionales_ |
-  | Autor  | Cualquier Usuario |
-  |Fecha | Cuando se desee |
+  | Actor | User/Customer |
+  Description | Customer must provide his personal data | _Basic flow | _Step-by-step description of the execution | _Step-by-step description of the execution.
+  | Basic flow | _Step-by-step description of the execution. (1->2->3.)_ |
+  | Pre-conditions | Must be Registered |  
+  | | Post-conditions | Must be able to edit and contact directly with any Pharmacy | | | Requirements | Person with the right to edit and contact directly with any Pharmacy |  
+  | | Requirements | Natural Person |
+  | Notes | _Additional Notes |
+  | Author | Any User |
+  | | Any User | | Date | Any Time |
 
- |  Caso de Uso	CU | Añadir Farmacia  |
+ CU Use Case | Add Pharmacy | Add Pharmacy |
   |---|---|
-  | Actor  |  Usuario/cliente |
-  | Descripción | El cliente añadirá una farmacia de confianza que sera la que el suela ir |
-  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
-  | Pre-condiciones | Debe estar identificado  |  
-  | Post-condiciones  | Podrá contactar directamente con cualquier Farmacia |  
-  |  Requerimientos | Persona Física  |
-  |  Notas |  _Notas adicionales_ |
-  | Autor  | Cualquier Usuario |
-  |Fecha | Cuando se desee |
+  | Actor | User/Customer |
+  | Description: The customer will add a trusted pharmacy which will be the one he usually goes to.
+  | Basic flow | _Step by step description of the execution. (1->2->3.)_ |
+  Pre-conditions | Must be identified | Post-conditions | Post-conditions | Post-conditions | Post-conditions | Post-conditions  
+  | | Post-conditions | You will be able to contact any Pharmacy directly.  
+  | Requirements | Physical Person |
+  | Notes | _Additional Notes |
+  | Author | Any User |
+  | | Any User | | Date | When desired |
 
- |  Caso de Uso	CU | Eliminar Farmacia  |
+ Use Case CU | | Delete Pharmacy | |
   |---|---|
-  | Actor  |  Usuario/cliente |
-  | Descripción | El cliente eliminará una farmacia de confianza |
-  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
-  | Pre-condiciones | Debe estar identificado  |  
-  | Post-condiciones  | No le aparecerá mas como farmacia de confianza |  
-  |  Requerimientos | Persona Física  |
-  |  Notas |  _Notas adicionales_ |
-  | Autor  | Cualquier Usuario |
-  |Fecha | Cuando se desee |
+  | Actor | User/Customer |
+  | Description: The customer will delete a trusted pharmacy.
+  | Basic flow | _Step by step description of the execution. (1->2->3.)_ |
+  Pre-conditions | Must be identified | Post-conditions | Must be identified |  
+  | | Post-conditions | You will no longer be listed as a trusted pharmacy.  
+  | Requirements | Physical Person |
+  | Notes | _Additional Notes |
+  | Author | Any User |
+  Date | Any User | Any Time |
 
- |  Caso de Uso	CU | Modificar Farmacia  |
+ | CU Use Case | Modify Pharmacy |
   |---|---|
-  | Actor  |  Usuario/cliente |
-  | Descripción | El cliente modificara una farmacia de confianza que sera la que el suela ir |
-  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
-  | Pre-condiciones | Debe estar identificado  |  
-  | Post-condiciones  | Podrá contactar directamente con cualquier Farmacia |  
-  |  Requerimientos | Persona Física  |
-  |  Notas |  _Notas adicionales_ |
-  | Autor  | Cualquier Usuario |
-  |Fecha | Cuando se desee |
+  | Actor | User/Customer |
+  | Description: The customer will modify a trusted pharmacy which is the one he usually goes to.
+  | Basic flow | _Step by step description of the execution. (1->2->3.)_ |
+  Pre-conditions | Must be identified | Post-conditions | Post-conditions | Post-conditions | Post-conditions | Post-conditions  
+  | | Post-conditions | You will be able to contact any Pharmacy directly |  
+  | Requirements | Physical Person |
+  | Notes | _Additional Notes |
+  | Author | Any User |
+  | | Any User | | Date | When desired |
 
- |  Caso de Uso	CU | Buscar Farmacia  |
+ | CU Use Case | Search Pharmacy |
   |---|---|
-  | Actor  |  Usuario/cliente |
-  | Descripción | El cliente podrá buscar la farmacia de guardia |
-  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
-  | Pre-condiciones | No es necesario estar Registrado ni Identificado, solo podrá ver que Farmacias estan de Guardia  |  
-  | Post-condiciones  | Podrá ver por diferentes formas cual es la Farmacia de guardia que mejor le venga |  
-  |  Requerimientos | Persona Física  |
-  |  Notas |  _Notas adicionales_ |
-  | Autor  | Cualquier Usuario |
-  |Fecha | Cuando se desee |
+  | Actor | User/Customer |
+  | Description: The customer will be able to search for the on-call pharmacy.
+  | Basic flow | _Step by step description of the execution. (1->2->3.)_ |
+  | Pre-conditions | It is not necessary to be Registered or Identified, you can only see which Pharmacies are on duty.  
+  | Post-conditions | You will be able to see by different ways which is the Pharmacy on duty that best suits your needs.  
+  Requirements | Requirements | Physical Person |
+  | Notes | _Additional Notes |
+  | Author | Any User |
+  | | Date | Any User |
 
-### Diagrama de Clases
+### Class Diagram
 
 <img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/main/img/DiagramaClasesPharmaGuardia.drawio.png"/>
 
 
-### Diagrama Entidad Relación y normalización de la base de datos
+### Entity-Relationship Diagram and database normalization
 
 - [ ] In process
 
-### Descripción de las tablas de la base de datos
+### Description of the database tables
 
 - [ ] In process
 
-### Definición y descripción de variables usadas en el sistema.
+### Definition and description of variables used in the system.
 
 - [ ] In process
 
-### Diccionario de datos
+### Data dictionary
 
 - [ ] In process
 
-### La descripción de módulos o procesos detallando Entrada-Proceso-Salida.
+### The description of modules or processes detailing Input-Process-Output.
 
 - [ ] In process
 
-### Elementos que debe incluir el manual del programador:
+### Elements to be included in the programmer's manual:
 
-Estructura de datos y características físicas y lógicas de los archivos usados.
-Detalle de las condiciones especiales de ejecución tales como banderas, palabras claves, prerrequisitos, usos específicos de recursos.
-Descripción de interfaces con otros sistemas o aplicaciones.
-Bitácora de cambios dentro de los mismos códigos fuentes que incluya el responsable del cambio, la fecha y la descripción del cambio
+Data structure and physical and logical characteristics of the files used.
+Details of special execution conditions such as flags, keywords, prerequisites, specific uses of resources.
+Description of interfaces with other systems or applications.
+Change log within the source code itself, including the person responsible for the change, the date and description of the change.
 
 </div>
