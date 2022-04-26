@@ -150,7 +150,7 @@ __Casos de Uso autor Usuario__
   | Autor  | Cualquier Usuario |
   |Fecha | Cuando se desee |
 
-## Diagrama de Clases
+### Diagrama de Clases
 
 <img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/main/img/DiagramaClasesPharmaGuardia.drawio.png"/>
 
