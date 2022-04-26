@@ -20,7 +20,7 @@ Taking into account that the people who maintain the system are not necessarily 
 
 ### Use Case Diagram
 
-<img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/develop/img/DiagramaCasosDeUso.jpg"/>
+<img src="https://user-images.githubusercontent.com/91060831/165343209-a381001f-f208-4d66-94b0-8bc26009d6c6.png"/>
 
 ### Specification Use Cases
 
