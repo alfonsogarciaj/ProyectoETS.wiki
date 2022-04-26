@@ -6,26 +6,18 @@ El manual del programador, también conocido como Manual Técnico o del analista
 
 Tomando en cuenta que las personas que dan mantenimiento al sistema no necesariamente son las mismas personas que lo desarrollaron, es necesario contar con una herramienta o el manual técnico que me permita aprender fácilmente como está integrado el sistema desde el punto de vista técnico, presentando claramente cada uno de los procesos del sistemas y su interrelación para formar el sistema completo. Además de indicar cada uno de los datos o información que se almacena en la base de datos del sistema, sus relaciones y las transformaciones que sufren los datos para convertirse en información.
 
- 
+### Introducción
 
-Elementos que debe incluir el Manual del Programador.
 
-Al igual que el manual de usuario, el manual del Programador debe contener los elementos que sean los más importantes para la empresa. A continuación se proponen unas partes fundamentales para un manual del programador:
+### Objetivos
 
-- Portada
-- Índice
-- Introducción
-- Objetivos
-- Requerimientos técnicos del sistema
-- Diagrama Casos de Uso
-- Diagrama de Clases
-- Diagrama Entidad Relación y normalización de la base de datos
-- Descripción de las tablas de la base de datos
-- Definición y descripción de variables usadas en el sistema.
-- Diccionario de datos
-- La descripción de módulos o procesos detallando Entrada-Proceso-Salida.
+- [ ] In process
 
-## Diagrama de Casos de USO
+### Requerimientos técnicos del sistema
+
+- [ ] In process
+
+### Diagrama de Casos de USO
 
 <img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/develop/img/DiagramaCasosDeUso.jpg"/>
 
@@ -163,6 +155,25 @@ __Casos de Uso autor Usuario__
 <img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/main/img/DiagramaClasesPharmaGuardia.drawio.png"/>
 
 
+### Diagrama Entidad Relación y normalización de la base de datos
+
+- [ ] In process
+
+### Descripción de las tablas de la base de datos
+
+- [ ] In process
+
+### Definición y descripción de variables usadas en el sistema.
+
+- [ ] In process
+
+### Diccionario de datos
+
+- [ ] In process
+
+### La descripción de módulos o procesos detallando Entrada-Proceso-Salida.
+
+- [ ] In process
 
 ### Elementos que debe incluir el manual del programador:
 
