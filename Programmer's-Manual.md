@@ -2,53 +2,56 @@
  
 <img src="https://user-images.githubusercontent.com/91060831/158379573-7c7fe284-87a3-40a3-b8eb-30874de5c57e.png" width="150"/>
 
-El manual del programador, también conocido como Manual Técnico o del analista, juega un papel importante dentro del sistema debido a que luego de instalar el sistema y ponerlo en producción, se tiene la ardua tarea de darle mantenimiento para que el sistema continúe siendo operacional.
+The programmer's manual, also known as the Technical or Analyst Manual, plays an important role within the system because after installing the system and putting it into production, there is the arduous task of maintaining it so that the system continues to be operational.
 
-Tomando en cuenta que las personas que dan mantenimiento al sistema no necesariamente son las mismas personas que lo desarrollaron, es necesario contar con una herramienta o el manual técnico que me permita aprender fácilmente como está integrado el sistema desde el punto de vista técnico, presentando claramente cada uno de los procesos del sistemas y su interrelación para formar el sistema completo. Además de indicar cada uno de los datos o información que se almacena en la base de datos del sistema, sus relaciones y las transformaciones que sufren los datos para convertirse en información.
+Taking into account that the people who maintain the system are not necessarily the same people who developed it, it is necessary to have a tool or technical manual that allows me to easily learn how the system is integrated from a technical point of view, clearly presenting each of the system processes and their interrelation to form the complete system. In addition to indicating each of the data or information that is stored in the system's database, their relationships and the transformations that the data undergoes to become information.
 
-### Introducción
-
-
-### Objetivos
+### Introduction
 
 - [ ] In process
 
-### Requerimientos técnicos del sistema
+### Objectives
 
 - [ ] In process
 
-### Diagrama de Casos de USO
+### Technical system requirements
+
+- [ ] In process
+
+### Use Case Diagram
 
 <img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/develop/img/DiagramaCasosDeUso.jpg"/>
 
-### Especificación Casos de USO
+### Specification Use Cases
 
-##### Autor: Farmacia
+##### Author: Farmacia
 
 
-|  Actor | XXX (Nombre del Actor) |
+| Actor | XXX (Actor's Name) |
 |---|---|
-| Descripción  | _Breve descripción del actor_  |
-| Características  | _Características que describen al actor_ |
-| Relaciones | _Relaciones que tiene con otros actores. Básicamente cuando realiza las mismas acciones que otro actor._  |
-| Referencias | _Que casos de uso realiza_ |   
-|  Notas |  _Notas adicionales_ |
-| Autor  | _Quien desarrolla la especificación del actor_ |
-|Fecha | _Fecha de la especificación_ |
+Description | _Brief description of the actor_ | _Characteristics describing the actor_ | _Features describing the actor
+Characteristics | _Characteristics that describe the actor_ | _Relationships with other actors_ | _Relationships that the actor has with other actors
+| Relationships | Relationships that the actor has with other actors. Basically when it performs the same actions as another actor.
+References _ _What use cases it performs_ | _Notes_ | _Additional notes_ | _Notes that describe the actor_ | _Note   
+| Notes | _Additional notes_ |
+| Author _ _Who developed the actor's specification_ | _Date_ _Date_ _Date of the actor's development_ | _Date of the actor's development
+|Date _ _Date of specification_ | _Date of the specification_ |
 
-__Casos de Uso autor Farmacia__
 
- |  Caso de Uso	CU | Registrarse  |
+Use Cases authored by Pharmacy
+
+ | CU Use Case | Register |
   |---|---|
-  | Actor  |  Farmacia |
-  | Descripción | La farmacia debe registrar su establecimiento con su horario |
-  | Flujo básico | _Descripción paso a paso de la ejecución. (1->2->3.)_ |
-  | Pre-condiciones | Debe solicitar Registrarse y a la comprobación del administrador  |  
-  | Post-condiciones  | Podrá establecer un horario y contartar con los clientes a traves de la aplicación  |  
-  |  Requerimientos | Farmacia Real  |
-  |  Notas |  _Notas adicionales_ |
-  | Autor  | Jefe de la Farmacia |
-  |Fecha | Cuando se desee |
+  | Actor | Pharmacy |
+  | Description | The pharmacy must register its establishment with its schedule.
+  | Basic flow | _Step by step description of the execution. (1->2->3.)_ |
+  | Pre-conditions | Must apply for registration and administrator verification | Post-conditions | Post-conditions | Post-conditions | Post-conditions | Post-conditions | Post-conditions  
+  | Post-conditions | You will be able to set up a schedule and contact customers through the application.  
+  | Requirements | Real Pharmacy |
+  | Notes | Additional Notes |
+  | Author | Chief Pharmacist |
+  Date | | When desired |
+
 
  |  Caso de Uso	CU | Identificarse  |
   |---|---|
