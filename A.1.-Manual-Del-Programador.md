@@ -63,16 +63,12 @@ __Casos de Uso autor Farmacia__
 ##### Autor: Usuario/Cliente
 
 
-
-|  Actor | XXX (Nombre del Actor) |
+|  Actor | Usuario/Cliente |
 |---|---|
-| Descripción  | _Breve descripción del actor_  |
-| Características  | _Características que describen al actor_ |
-| Relaciones | _Relaciones que tiene con otros actores. Básicamente cuando realiza las mismas acciones que otro actor._  |
-| Referencias | _Que casos de uso realiza_ |   
-|  Notas |  _Notas adicionales_ |
-| Autor  | _Quien desarrolla la especificación del actor_ |
-|Fecha | _Fecha de la especificación_ |
+| Descripción  | _Cualquier Usario que desee buscar una farmacia de guardia o contactar con esta_  |
+| Características  | _Cualquier Usuario_ |
+| Relaciones | _Relación con la Farmacia de confianza_  |
+| Referencias | _Se especifica acontinuación_ |   
 
 __Casos de Uso autor Usuario__
 
