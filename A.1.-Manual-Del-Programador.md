@@ -63,12 +63,12 @@ __Casos de Uso autor Farmacia__
 ##### Autor: Usuario/Cliente
 
 
-|  Actor | Usuario/Cliente |
+| Actor | User/Client |
 |---|---|
-| Descripción  | _Cualquier Usario que desee buscar una farmacia de guardia o contactar con esta_  |
-| Características  | _Cualquier Usuario_ |
-| Relaciones | _Relación con la Farmacia de confianza_  |
-| Referencias | _Se especifica acontinuación_ |   
+| Description: _Any User who wants to search for or contact an on-call pharmacy_.
+Characteristics: _Any User_ | _Any User_ | _Relationships | _Relationships
+Relationship _ _Relationship with the pharmacy of trust_ | _Relationship with the pharmacy of trust_ | _Relationship with the pharmacy of trust_ | _References
+| References _ _It is specified below_ | |   
 
 __Casos de Uso autor Usuario__
 
