@@ -26,15 +26,13 @@ Tomando en cuenta que las personas que dan mantenimiento al sistema no necesaria
 ##### Autor: Farmacia
 
 
-|  Actor | XXX (Nombre del Actor) |
+|  Actor | Farmacia |
 |---|---|
-| Descripción  | _Breve descripción del actor_  |
-| Características  | _Características que describen al actor_ |
-| Relaciones | _Relaciones que tiene con otros actores. Básicamente cuando realiza las mismas acciones que otro actor._  |
-| Referencias | _Que casos de uso realiza_ |   
+| Descripción  | Farmacia que quieran formar parte de la aplicación para interactuar con el Cliente  |
+| Características  | _Cualquier Farmacia de Canarias_ |
+| Relaciones | _Se puede comunicar con el Cliente._  |
+| Referencias | Expuesto acontinuación |   
 |  Notas |  _Notas adicionales_ |
-| Autor  | _Quien desarrolla la especificación del actor_ |
-|Fecha | _Fecha de la especificación_ |
 
 __Casos de Uso autor Farmacia__
 
