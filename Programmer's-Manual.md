@@ -155,7 +155,7 @@ __User Author Use Cases__
 
 ### Class Diagram
 
-<img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/main/img/DiagramaClasesPharmaGuardia.drawio.png"/>
+<img src="https://github.com/alfonsogj14/ProyectoETS/blob/main/img/DiagramaClasesPharmaGuardaEN.drawio.png"/>
 
 
 ### Entity-Relationship Diagram and database normalization
