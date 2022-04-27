@@ -152,7 +152,7 @@ __Casos de Uso autor Usuario__
 
 ### Diagrama de Clases
 
-<img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/main/img/DiagramaClasesPharmaGuardiaES.drawio.png"/>
+<img src="https://raw.githubusercontent.com/alfonsogj14/ProyectoETS/main/img/DiagramaClasesPharmaGuardaES.drawio.png"/>
 
 
 ### Diagrama Entidad Relación y normalización de la base de datos
