@@ -11,9 +11,9 @@ It is a project focused on fully helping the user by facilitating any management
 
 [Project Main Page](https://github.com/alfonsogj14/ProyectoETS)
 
-[User Manual](https://github.com/alfonsogj14/ProyectoETS/wiki/User-Manual)
+[User Manual](https://github.com/alfonsogj14/ProyectoETS/wiki/B.2.-User's-Manual)
 
-[Programmer's Manual](https://github.com/alfonsogj14/ProyectoETS/wiki/Programmer's-Manual)
+[Programmer's Manual](https://github.com/alfonsogj14/ProyectoETS/wiki/B.1.-Programmer's-Manual)
 
 </div>
 
