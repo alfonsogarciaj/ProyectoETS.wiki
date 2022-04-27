@@ -27,13 +27,15 @@ Taking into account that the people who maintain the system are not necessarily 
 ##### Author: Farmacia
 
 
+
 | Actor | Pharmacy |
 |---|---|
 | Description | Pharmacy that want to be part of the application to interact with the Client | |
-| Characteristics: _Any Pharmacy in the Canary Islands_.
-| | Relationships | _Can communicate with the Customer | |
-References | | Exposed below | | _Notes   
+| Characteristics | Any Pharmacy in the Canary Islands.|
+| Relationships | Can communicate with the Customer | |
+| References |  Exposed below | | _Notes   
 | Notes | _Additional Notes_ |
+
 
 
 __Use Cases authored by Pharmacy__
