@@ -11,9 +11,9 @@ Es un proyecto enfocado ayudar plenamente al usuario facilitando cualquier gesti
 
 [Página Principal Proyecto](https://github.com/alfonsogj14/ProyectoETS)
 
-[Manual del Usuario](https://github.com/alfonsogj14/ProyectoETS/wiki/Manual-del-Usuario)
+[Manual del Usuario](https://github.com/alfonsogj14/ProyectoETS/wiki/A.2.-Manual-Del-Usuario)
 
-[Manual del Programador](https://github.com/alfonsogj14/ProyectoETS/wiki/Manual-del-Programador)
+[Manual del Programador](https://github.com/alfonsogj14/ProyectoETS/wiki/A.1.-Manual-Del-Programador)
 
 </div>
 
