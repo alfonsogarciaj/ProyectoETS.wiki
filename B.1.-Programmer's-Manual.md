@@ -27,15 +27,13 @@ Taking into account that the people who maintain the system are not necessarily 
 ##### Author: Farmacia
 
 
-| Actor | XXX (Actor's Name) |
+| Actor | Pharmacy |
 |---|---|
-Description | _Brief description of the actor_ | _Characteristics describing the actor_ | _Features describing the actor
-Characteristics | _Characteristics that describe the actor_ | _Relationships with other actors_ | _Relationships that the actor has with other actors
-| Relationships | Relationships that the actor has with other actors. Basically when it performs the same actions as another actor.
-References _ _What use cases it performs_ | _Notes_ | _Additional notes_ | _Notes that describe the actor_ | _Note   
-| Notes | _Additional notes_ |
-| Author: Who developed the actor's specification_ | _Date_ _Date_ _Date of the actor's development_ | _Date of the actor's development
-|Date: Date of specification_ | _Date of the specification_ |
+| Description | Pharmacy that want to be part of the application to interact with the Client | |
+| Characteristics: _Any Pharmacy in the Canary Islands_.
+| | Relationships | _Can communicate with the Customer | |
+References | | Exposed below | | _Notes   
+| Notes | _Additional Notes_ |
 
 
 __Use Cases authored by Pharmacy__
@@ -67,17 +65,13 @@ __Use Cases authored by Pharmacy__
 
 ##### Author: User/Customer
 
-
-
-| Actor | XXX (Actor's Name) |
+| Actor | User/Client |
 |---|---|
-Description | _Brief description of the actor_ | _Characteristics describing the actor_ | _Features describing the actor
-Characteristics | _Characteristics that describe the actor_ | _Relationships with other actors_ | _Relationships that the actor has with other actors
-| Relationships | _Relationships that the actor has with other actors. Basically when it performs the same actions as another actor.
-References _ _What use cases it performs_ | _Notes_ | _Additional notes_ | _Notes that describe the actor_ | _Note   
-| Notes | _Additional notes_ |
-| Author _ _Who developed the actor's specification_ | _Date_ _Date_ _Date of the actor's development_ | _Date of the actor's development
-|Date _ _Date of specification_ | _Date of the specification_ |
+| Description: _Any User who wants to search for or contact an on-call pharmacy_.
+Characteristics: _Any User_ | _Any User_ | _Relationships | _Relationships
+Relationship _ _Relationship with the pharmacy of trust_ | _Relationship with the pharmacy of trust_ | _Relationship with the pharmacy of trust_ | _References
+| References _ _It is specified below_ | |   
+
 
 __User Author Use Cases__
 
